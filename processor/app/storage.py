@@ -68,10 +68,12 @@ class OpenSearchStorage:
     def __init__(self, url: str | None = None) -> None:
         self.url = url or os.getenv("OPENSEARCH_URL", "http://opensearch-node:9200")
         self.client = OpenSearch(hosts=[self.url], use_ssl=False, verify_certs=False, timeout=15)
+        self._templates_ensured = False
 
     def ensure_templates(self) -> None:
         self.client.indices.put_index_template(name="network-alerts-template", body=ALERTS_TEMPLATE)
         self.client.indices.put_index_template(name="network-incidents-template", body=INCIDENTS_TEMPLATE)
+        self._templates_ensured = True
 
     @staticmethod
     def _month_suffix(iso_ts: str | None = None) -> str:
@@ -85,6 +87,8 @@ class OpenSearchStorage:
 
     def index_batch(self, alerts: list[dict[str, Any]], incidents: list[dict[str, Any]]) -> tuple[int, int]:
         """Bulk-index alerts and upsert correlated incidents into OpenSearch."""
+        if not self._templates_ensured:
+            self.ensure_templates()
         actions: list[dict[str, Any]] = []
         for alert in alerts:
             index_name = f"network-alerts-{self._month_suffix(alert.get('timestamp'))}"
