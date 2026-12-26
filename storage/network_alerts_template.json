@@ -1,0 +1,31 @@
+{
+  "index_patterns": ["network-alerts-*"],
+  "priority": 100,
+  "template": {
+    "settings": {
+      "number_of_shards": 1,
+      "number_of_replicas": 0
+    },
+    "mappings": {
+      "properties": {
+        "event_id":        { "type": "keyword" },
+        "timestamp":       { "type": "date" },
+        "device_name":     { "type": "keyword" },
+        "device_type":     { "type": "keyword" },
+        "source_protocol": { "type": "keyword" },
+        "severity":        { "type": "keyword" },
+        "severity_raw":    { "type": "integer" },
+        "category":        { "type": "keyword" },
+        "event_code":      { "type": "keyword" },
+        "src_ip":          { "type": "ip" },
+        "dst_ip":          { "type": "ip" },
+        "src_port":        { "type": "integer" },
+        "dst_port":        { "type": "integer" },
+        "interface":       { "type": "keyword" },
+        "group_key":       { "type": "keyword" },
+        "message":         { "type": "text" },
+        "raw_log":         { "type": "text" }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "index_patterns": ["network-incidents-*"],
+  "priority": 100,
+  "template": {
+    "settings": {
+      "number_of_shards": 1,
+      "number_of_replicas": 0
+    },
+    "mappings": {
+      "properties": {
+        "incident_id": { "type": "keyword" },
+        "group_key":   { "type": "keyword" },
+        "rule_name":   { "type": "keyword" },
+        "device_name": { "type": "keyword" },
+        "device_type": { "type": "keyword" },
+        "severity":    { "type": "keyword" },
+        "category":    { "type": "keyword" },
+        "status":      { "type": "keyword" },
+        "count":       { "type": "integer" },
+        "first_seen":  { "type": "date" },
+        "last_seen":   { "type": "date" },
+        "src_ip":      { "type": "ip" },
+        "interface":   { "type": "keyword" },
+        "summary":     { "type": "text" }
+      }
+    }
+  }
+}
