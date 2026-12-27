@@ -1,0 +1,26 @@
+﻿incident_id,rule_name,device_name,device_type,severity,count,first_seen,last_seen,summary
+c05cc788df525d4c,HIGH_SEVERITY_SPIKE,SW-ACCESS-02,switch,critical,260,2026-12-27T04:07:46Z,2026-12-27T04:08:01Z,SW-ACCESS-02 exceeded 20 high/critical alerts (260 in 60s)
+5d1a7010c9673df5,HIGH_SEVERITY_SPIKE,RTR-CORE-01,router,critical,123,2026-12-27T04:07:47Z,2026-12-27T04:08:01Z,RTR-CORE-01 exceeded 20 high/critical alerts (123 in 60s)
+feb281e69f1b7a2e,DEDUP_GROUP,SW-ACCESS-02,switch,critical,101,2026-12-27T04:07:46Z,2026-12-27T04:08:01Z,"Grouped PORT_SECURITY_VIOLATION on SW-ACCESS-02: Security violation occurred, caused by MAC 00:11:22:33:44:55 on port GigabitEthernet0/1"
+dc939cbb13237f47,LINK_FLAPPING,RTR-CORE-01,router,high,95,2026-12-27T04:07:46Z,2026-12-27T04:08:01Z,Interface FastEthernet0/12 on RTR-CORE-01 flapped 95 times within 120s
+5448a164259b97ae,PORT_SCAN_OR_BRUTEFORCE,FW-EDGE-01,firewall,critical,88,2026-12-27T04:07:46.847098Z,2026-12-27T04:08:01.896654Z,Detected 88 blocked attempts from 198.51.100.25 on FW-EDGE-01 within 60s
+b7cbe0ee85326afc,DEDUP_GROUP,SW-ACCESS-02,switch,critical,87,2026-12-27T04:07:46Z,2026-12-27T04:08:01Z,"Grouped PORT_SECURITY_VIOLATION on SW-ACCESS-02: Security violation occurred, caused by MAC 00:11:22:33:44:55 on port GigabitEthernet0/2"
+0c4b872e0de258e7,LINK_FLAPPING,RTR-CORE-01,router,high,87,2026-12-27T04:07:46Z,2026-12-27T04:08:01Z,Interface GigabitEthernet0/2 on RTR-CORE-01 flapped 87 times within 120s
+1391701c3d648769,PORT_SCAN_OR_BRUTEFORCE,FW-EDGE-01,firewall,critical,85,2026-12-27T04:07:46.442661Z,2026-12-27T04:08:01.896654Z,Detected 85 blocked attempts from 198.51.100.77 on FW-EDGE-01 within 60s
+4c2717de544825dd,DEDUP_GROUP,SW-DIST-01,switch,medium,84,2026-12-27T04:07:46Z,2026-12-27T04:08:01Z,Grouped STP_TOPOLOGY_CHANGE on SW-DIST-01: Topology change detected on FastEthernet0/12
+955ceba571b448ff,PORT_SCAN_OR_BRUTEFORCE,FW-EDGE-01,firewall,critical,84,2026-12-27T04:07:46.847098Z,2026-12-27T04:08:01.896654Z,Detected 84 blocked attempts from 203.0.113.44 on FW-EDGE-01 within 60s
+695b1d26d194768f,DEDUP_GROUP,SW-DIST-01,switch,medium,83,2026-12-27T04:07:46Z,2026-12-27T04:08:01Z,Grouped STP_TOPOLOGY_CHANGE on SW-DIST-01: Topology change detected on GigabitEthernet0/1
+de791b009a4891a1,DEDUP_GROUP,RTR-EDGE-02,router,low,81,2026-12-27T04:07:46Z,2026-12-27T04:08:01Z,"Grouped OSPF_ADJACENCY_CHANGE on RTR-EDGE-02: Process 1, Nbr 192.0.2.10 on GigabitEthernet0/1 from FULL to DOWN, Neighbor Down: Dead timer expired"
+d2aeb90160298d8a,LINK_FLAPPING,RTR-CORE-01,router,high,80,2026-12-27T04:07:46Z,2026-12-27T04:08:01Z,Interface GigabitEthernet0/1 on RTR-CORE-01 flapped 80 times within 120s
+8d0d76482569ed0b,DEDUP_GROUP,SW-DIST-01,switch,medium,80,2026-12-27T04:07:46Z,2026-12-27T04:08:01Z,Grouped STP_TOPOLOGY_CHANGE on SW-DIST-01: Topology change detected on GigabitEthernet0/2
+9f08d0c58b6158eb,DEDUP_GROUP,RTR-EDGE-02,router,low,76,2026-12-27T04:07:46Z,2026-12-27T04:08:01Z,"Grouped OSPF_ADJACENCY_CHANGE on RTR-EDGE-02: Process 1, Nbr 192.0.2.20 on FastEthernet0/12 from FULL to DOWN, Neighbor Down: Dead timer expired"
+e0f228bdf6225fa4,DEDUP_GROUP,LabSZ,linux_host,medium,75,2026-12-26T09:42:39Z,2026-12-26T09:42:39Z,Grouped AUTH_FAILED on LabSZ: sshd[24494]: Failed password for invalid user PlcmSpIp from 198.51.100.225 port 51966 ssh2
+eaa01ef7862a2a92,DEDUP_GROUP,RTR-EDGE-02,router,low,74,2026-12-27T04:07:46Z,2026-12-27T04:08:01Z,"Grouped OSPF_ADJACENCY_CHANGE on RTR-EDGE-02: Process 1, Nbr 10.10.20.5 on GigabitEthernet0/2 from FULL to DOWN, Neighbor Down: Dead timer expired"
+509886d95b59a745,DEDUP_GROUP,SW-ACCESS-02,switch,critical,72,2026-12-27T04:07:46Z,2026-12-27T04:08:01Z,"Grouped PORT_SECURITY_VIOLATION on SW-ACCESS-02: Security violation occurred, caused by MAC 00:11:22:33:44:55 on port FastEthernet0/12"
+f6f8083e6559c884,DEDUP_GROUP,FW-EDGE-01,firewall,medium,71,2026-12-27T04:07:46.233112Z,2026-12-27T04:08:01.896654Z,Grouped FIREWALL_DENY on FW-EDGE-01: Blocked unauthorized connection attempt
+554c75a320aeda94,DEDUP_GROUP,FW-EDGE-01,firewall,medium,69,2026-12-27T04:07:46.233112Z,2026-12-27T04:08:01.896654Z,Grouped FIREWALL_DENY on FW-EDGE-01: Blocked unauthorized connection attempt
+0f509750d28b10fe,DEDUP_GROUP,FW-EDGE-01,firewall,medium,65,2026-12-27T04:07:46.233112Z,2026-12-27T04:08:01.896654Z,Grouped FIREWALL_DENY on FW-EDGE-01: Blocked unauthorized connection attempt
+6436de5752ae30b4,DEDUP_GROUP,LabSZ,linux_host,medium,54,2026-12-26T09:42:39Z,2026-12-26T09:42:39Z,Grouped AUTH_FAILED on LabSZ: sshd[24285]: Failed password for root from 198.51.100.76 port 53584 ssh2
+266de485d71370ae,DEDUP_GROUP,RTR-CORE-01,router,low,54,2026-12-27T04:07:46Z,2026-12-27T04:08:01Z,"Grouped LINK_UP on RTR-CORE-01: Line protocol on Interface GigabitEthernet0/2, changed state to up"
+94775d5abebfb74e,DEDUP_GROUP,RTR-CORE-01,router,high,53,2026-12-27T04:07:46Z,2026-12-27T04:08:01Z,"Grouped LINK_DOWN on RTR-CORE-01: Line protocol on Interface FastEthernet0/12, changed state to down"
+d031f19d0c622dc8,DEDUP_GROUP,LabSZ,linux_host,medium,52,2026-12-26T09:42:39Z,2026-12-26T09:42:39Z,Grouped AUTH_FAILED on LabSZ: sshd[24494]: input_userauth_request: invalid user PlcmSpIp [preauth]
